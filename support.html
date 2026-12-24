@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support - Inxo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <style>
+        .policy-content { padding: 120px 0 60px; max-width: 800px; margin: 0 auto; }
+        h1 { margin-bottom: 40px; }
+        h2 { margin: 30px 0 15px; }
+        h3 { margin: 24px 0 8px; font-size: 1.05rem; }
+        p { margin-bottom: 15px; color: #444; }
+        a { color: var(--accent); }
+        .back-home { text-decoration: none; color: var(--accent); font-weight: 600; }
+        .policy-topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; flex-wrap: wrap; gap: 12px; }
+        .lang-switch button {
+            border: 1px solid #ddd; background: #fff; color: #444;
+            padding: 6px 16px; border-radius: 20px; font-size: 14px;
+            font-weight: 600; cursor: pointer; margin-left: 8px;
+            font-family: inherit;
+        }
+        .lang-switch button.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+        .footer-note { margin-top: 50px; padding-top: 20px; border-top: 1px solid #eee; font-size: 0.9em; color: #888; }
+    </style>
+</head>
+<body>
+    <div class="container policy-content">
+        <div class="policy-topbar">
+            <a href="index.html" class="back-home">← Back to Home</a>
+            <div class="lang-switch">
+                <button type="button" id="btn-en" class="active" onclick="setLang('en')">English</button>
+                <button type="button" id="btn-cn" onclick="setLang('cn')">中文</button>
+            </div>
+        </div>
+
+        <!-- ===================== English ===================== -->
+        <div id="doc-en">
+            <h1>Support</h1>
+            <p>Need help with Inxo? The most common questions are answered below. If you are still stuck, reach out — we read every message.</p>
+
+            <h2>Frequently Asked Questions</h2>
+
+            <h3>Why isn't the shield working?</h3>
+            <p>Open Profile &rarr; Screen Time and make sure access is granted. iOS requires this permission to shield apps; reopen the shielded app to see the focus screen.</p>
+
+            <h3>Why does Inxo need Screen Time access?</h3>
+            <p>It's Apple's Family Controls "individual" authorization, used only to show the block screen on the apps you pick. It doesn't read your usage time and is never shared with third parties.</p>
+
+            <h3>Is my data uploaded anywhere?</h3>
+            <p>No. Inxo is local-first: your mood records stay on your device and are never uploaded to our servers.</p>
+
+            <h3>Will my data survive a reinstall or a new phone?</h3>
+            <p>If you enable "iCloud Sync" in Profile, records are backed up to your Apple account. Sign in with the same account on a new device and enable sync to restore them.</p>
+
+            <h2>Contact Us</h2>
+            <p>Questions, bug reports, or feature ideas are all welcome. Email us and we'll get back to you as soon as we can.</p>
+            <p><strong>Email:</strong> <a href="mailto:ericoliver1303@outlook.com">ericoliver1303@outlook.com</a></p>
+        </div>
+
+        <!-- ===================== 中文 ===================== -->
+        <div id="doc-cn" style="display:none">
+            <h1>技术支持</h1>
+            <p>使用 Inxo 遇到问题？下面是常见问题解答。如果仍未解决，欢迎联系我们——每一封邮件我们都会看。</p>
+
+            <h2>常见问题</h2>
+
+            <h3>屏蔽为什么没有生效？</h3>
+            <p>请先到「个人中心 &rarr; 屏幕使用时间」确认权限已开启。iOS 需要这一权限才能拦截 App，授权后重新打开被屏蔽的 App 即可看到专注页。</p>
+
+            <h3>为什么需要屏幕使用时间权限？</h3>
+            <p>这是 Apple 的 Family Controls「自我管理」授权，仅用于在你选定的 App 上显示拦截页。它不会读取你的使用时长，也不会分享给任何第三方。</p>
+
+            <h3>我的数据会被上传吗？</h3>
+            <p>不会。Inxo 采用本地优先架构，心情记录只保存在你的设备上，不会上传到我们的服务器。</p>
+
+            <h3>换手机或重装后数据还在吗？</h3>
+            <p>只要在个人中心开启「iCloud 数据同步」，记录会备份到你的 Apple 账户；在新设备用同一账户登录并开启同步即可恢复。</p>
+
+            <h2>联系我们</h2>
+            <p>无论是问题、Bug 反馈还是功能建议，都欢迎来信，我们会尽快回复。</p>
+            <p><strong>邮箱：</strong><a href="mailto:ericoliver1303@outlook.com">ericoliver1303@outlook.com</a></p>
+        </div>
+
+        <div class="footer-note">
+            &copy; 2026 Chongqing Wanyijia Technology Co., Ltd.
+        </div>
+    </div>
+
+    <script>
+        function setLang(lang) {
+            document.getElementById('doc-en').style.display = lang === 'en' ? 'block' : 'none';
+            document.getElementById('doc-cn').style.display = lang === 'cn' ? 'block' : 'none';
+            document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+            document.getElementById('btn-cn').classList.toggle('active', lang === 'cn');
+            document.documentElement.lang = lang === 'cn' ? 'zh-CN' : 'en';
+        }
+    </script>
+</body>
+</html>
