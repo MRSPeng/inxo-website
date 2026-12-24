@@ -11,36 +11,113 @@
         h1 { margin-bottom: 40px; }
         h2 { margin: 30px 0 15px; }
         p { margin-bottom: 15px; color: #444; }
-        .back-home { display: inline-block; margin-bottom: 20px; text-decoration: none; color: var(--accent); font-weight: 600; }
+        .back-home { text-decoration: none; color: var(--accent); font-weight: 600; }
+        .policy-topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; flex-wrap: wrap; gap: 12px; }
+        .lang-switch button {
+            border: 1px solid #ddd; background: #fff; color: #444;
+            padding: 6px 16px; border-radius: 20px; font-size: 14px;
+            font-weight: 600; cursor: pointer; margin-left: 8px;
+            font-family: inherit;
+        }
+        .lang-switch button.active { background: var(--accent); color: #fff; border-color: var(--accent); }
         .footer-note { margin-top: 50px; padding-top: 20px; border-top: 1px solid #eee; font-size: 0.9em; color: #888; }
     </style>
 </head>
 <body>
     <div class="container policy-content">
-        <a href="index.html" class="back-home">← Back to Home</a>
-        <h1>Privacy Policy</h1>
-        <p>Last updated: December 07, 2026</p>
-        <p>Chongqing Wanyijia Technology Co., Ltd. ("we", "our", or "us") operates the Inxo mobile application. This Privacy Policy describes how your information is handled.</p>
-        
-        <h2>1. Zero Data Collection Architecture</h2>
-        <p>Inxo is built on a "Local-First" architecture. We do not collect, upload, store, or transmit any of your personal information, application usage statistics, or focus records to our servers. All data processing occurs exclusively on your local device. Our website is hosted on GitHub Pages to ensure high availability and security without any data collection mechanisms.</p>
+        <div class="policy-topbar">
+            <a href="index.html" class="back-home">← Back to Home</a>
+            <div class="lang-switch">
+                <button type="button" id="btn-en" class="active" onclick="setLang('en')">English</button>
+                <button type="button" id="btn-cn" onclick="setLang('cn')">中文</button>
+            </div>
+        </div>
 
-        <h2>2. Use of Screen Time API (Family Control)</h2>
-        <p>Inxo utilizes Apple's Screen Time API solely to enable app protection features and focus management. This is an "Individual" management permission. The usage data is managed by iOS and is <strong>never</strong> shared with or accessible by Chongqing Wanyijia Technology Co., Ltd.</p>
+        <!-- ===================== English ===================== -->
+        <div id="doc-en">
+            <h1>Privacy Policy</h1>
+            <p>Last updated: December 24, 2026</p>
+            <p>Chongqing Wanyijia Technology Co., Ltd. ("we", "our", or "us") operates the Inxo mobile application. This Privacy Policy describes how your information is handled.</p>
 
-        <h2>3. iCloud Synchronization</h2>
-        <p>If you opt-in to iCloud sync, your configuration and local data will be synchronized across your devices via your personal Apple iCloud account. This data is encrypted and stored in your own iCloud space. We have no access to this data.</p>
+            <h2>1. Zero Data Collection Architecture</h2>
+            <p>Inxo is built on a "Local-First" architecture. We do not collect, upload, store, or transmit any of your personal information, application usage statistics, or focus records to our servers. All data processing occurs exclusively on your local device. Our website is hosted on GitHub Pages to ensure high availability and security without any data collection mechanisms.</p>
 
-        <h2>4. Information Security</h2>
-        <p>Since we do not hold your data, there is no risk of data breach from our side. Your data security is maintained by Apple's iOS security infrastructure and your own device's security settings.</p>
+            <h2>2. Use of Screen Time API (Family Controls)</h2>
+            <p>Inxo utilizes Apple's Screen Time API solely to enable app protection features and focus management. This is an "Individual" management permission. The usage data is managed by iOS and is <strong>never</strong> shared with or accessible by Chongqing Wanyijia Technology Co., Ltd.</p>
 
-        <h2>5. Contact & Support</h2>
-        <p>For any inquiries regarding privacy or your data, please contact our support team at:</p>
-        <p><strong>Email:</strong> ericoliver1303@outlook.com</p>
+            <h2>3. iCloud Synchronization</h2>
+            <p>If you opt-in to iCloud sync, your configuration and local data will be synchronized across your devices via your personal Apple iCloud account. This data is encrypted and stored in your own iCloud space. We have no access to this data.</p>
+
+            <h2>4. Third-Party Sharing</h2>
+            <p>We do not sell, rent, or share your personal information with any third party. Inxo contains no third-party advertising, analytics, or tracking SDKs. All processing is performed locally by Apple's iOS frameworks. Any data you choose to sync is stored only in your personal iCloud account and is governed by Apple's privacy policy.</p>
+
+            <h2>5. Data Retention, Deletion &amp; Your Rights</h2>
+            <p>Because we do not collect or store your data on any server, there is no personal data for us to retain or delete. You remain in full control of your data at all times:</p>
+            <p>&bull; <strong>Local data:</strong> you can delete all locally stored data at any time from within the Inxo app, or by uninstalling the app from your device.</p>
+            <p>&bull; <strong>iCloud data:</strong> you can remove synced data via your device's Settings &rarr; [your Apple Account] &rarr; iCloud &rarr; Manage Account Storage.</p>
+            <p>&bull; <strong>Screen Time permission:</strong> you can revoke Inxo's Screen Time / Family Controls authorization at any time in iOS Settings &rarr; Screen Time.</p>
+            <p>If you have any questions about your data or wish to exercise your rights, please contact us using the details below.</p>
+
+            <h2>6. Children's Privacy</h2>
+            <p>Inxo is not directed to children under the age of 13 (or the minimum age required in your jurisdiction). We do not knowingly collect any personal information from children. Because Inxo does not collect any personal data at all, no such information is ever gathered from any user, including children.</p>
+
+            <h2>7. Information Security</h2>
+            <p>Since we do not hold your data, there is no risk of data breach from our side. Your data security is maintained by Apple's iOS security infrastructure and your own device's security settings.</p>
+
+            <h2>8. Contact &amp; Support</h2>
+            <p>For any inquiries regarding privacy or your data, please contact our support team at:</p>
+            <p><strong>Email:</strong> ericoliver1303@outlook.com</p>
+        </div>
+
+        <!-- ===================== 中文 ===================== -->
+        <div id="doc-cn" style="display:none">
+            <h1>隐私政策</h1>
+            <p>最后更新：2026 年 12 月 24 日</p>
+            <p>重庆万忆嘉科技有限公司（以下称「我们」）运营本应用（Inxo）移动应用程序。本隐私政策说明我们如何处理你的信息。</p>
+
+            <h2>1. 零数据采集架构</h2>
+            <p>本应用采用「本地优先（Local-First）」架构。我们不会收集、上传、存储或向我们的服务器传输你的任何个人信息、使用统计或专注记录。所有数据处理均仅在你的本地设备上完成。我们的官网托管于 GitHub Pages，以确保高可用性与安全性，且不含任何数据采集机制。</p>
+
+            <h2>2. 屏幕使用时间 API（家庭控制）的使用</h2>
+            <p>本应用仅使用 Apple 的屏幕使用时间（Screen Time）API 来实现应用保护与专注管理功能。该授权为「个人（Individual）」管理模式。相关使用数据由 iOS 管理，绝不会与重庆万忆嘉科技有限公司共享，亦不会被我们访问。</p>
+
+            <h2>3. iCloud 同步</h2>
+            <p>若你选择开启 iCloud 同步，你的配置与本地数据将通过你个人的 Apple iCloud 账户在你的多台设备间同步。该数据经过加密并存储在你自己的 iCloud 空间中，我们无法访问。</p>
+
+            <h2>4. 第三方共享</h2>
+            <p>我们不会出售、出租或向任何第三方共享你的个人信息。本应用不包含任何第三方广告、分析或追踪 SDK，所有处理均由 Apple 的 iOS 系统框架在本地完成。你选择同步的数据仅存储在你个人的 iCloud 账户中，并受 Apple 隐私政策约束。</p>
+
+            <h2>5. 数据保留、删除与你的权利</h2>
+            <p>由于我们不在任何服务器上收集或存储你的数据，因此我们没有任何可供保留或删除的你的个人数据。你始终完全掌控自己的数据：</p>
+            <p>&bull; <strong>本地数据：</strong>你可随时在应用内清除全部本地数据，或通过卸载应用将其删除。</p>
+            <p>&bull; <strong>iCloud 数据：</strong>你可通过设备「设置」&rarr;「[你的 Apple 账户]」&rarr;「iCloud」&rarr;「管理账户存储」删除已同步的数据。</p>
+            <p>&bull; <strong>屏幕使用时间授权：</strong>你可随时在 iOS「设置」&rarr;「屏幕使用时间」中撤销本应用的屏幕使用时间 / 家庭控制授权。</p>
+            <p>如你对个人数据有任何疑问或希望行使相关权利，请通过下方方式联系我们。</p>
+
+            <h2>6. 儿童隐私</h2>
+            <p>本应用不面向 13 周岁以下（或你所在司法辖区规定的最低年龄以下）的儿童。我们不会有意收集儿童的任何个人信息。由于本应用完全不收集任何个人数据，因此不会从任何用户（包括儿童）处获取此类信息。</p>
+
+            <h2>7. 信息安全</h2>
+            <p>由于我们不持有你的数据，因此不存在由我方导致的数据泄露风险。你的数据安全由 Apple 的 iOS 安全体系及你自身设备的安全设置保障。</p>
+
+            <h2>8. 联系我们</h2>
+            <p>如你有任何关于隐私或你的数据的疑问，请通过以下方式联系我们的支持团队：</p>
+            <p><strong>邮箱：</strong>ericoliver1303@outlook.com</p>
+        </div>
 
         <div class="footer-note">
             &copy; 2026 Chongqing Wanyijia Technology Co., Ltd.
         </div>
     </div>
+
+    <script>
+        function setLang(lang) {
+            document.getElementById('doc-en').style.display = lang === 'en' ? 'block' : 'none';
+            document.getElementById('doc-cn').style.display = lang === 'cn' ? 'block' : 'none';
+            document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+            document.getElementById('btn-cn').classList.toggle('active', lang === 'cn');
+            document.documentElement.lang = lang === 'cn' ? 'zh-CN' : 'en';
+        }
+    </script>
 </body>
 </html>
