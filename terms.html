@@ -11,38 +11,111 @@
         h1 { margin-bottom: 40px; }
         h2 { margin: 30px 0 15px; }
         p { margin-bottom: 15px; color: #444; }
-        .back-home { display: inline-block; margin-bottom: 20px; text-decoration: none; color: var(--accent); font-weight: 600; }
+        .back-home { text-decoration: none; color: var(--accent); font-weight: 600; }
+        .policy-topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; flex-wrap: wrap; gap: 12px; }
+        .lang-switch button {
+            border: 1px solid #ddd; background: #fff; color: #444;
+            padding: 6px 16px; border-radius: 20px; font-size: 14px;
+            font-weight: 600; cursor: pointer; margin-left: 8px;
+            font-family: inherit;
+        }
+        .lang-switch button.active { background: var(--accent); color: #fff; border-color: var(--accent); }
         .footer-note { margin-top: 50px; padding-top: 20px; border-top: 1px solid #eee; font-size: 0.9em; color: #888; }
     </style>
 </head>
 <body>
     <div class="container policy-content">
-        <a href="index.html" class="back-home">← Back to Home</a>
-        <h1>Terms of Service</h1>
-        <p>Last updated: December 07, 2026</p>
-        <p>Welcome to Inxo. These Terms of Service ("Terms") govern your use of the Inxo mobile application provided by Chongqing Wanyijia Technology Co., Ltd. ("Company", "we", or "us").</p>
-        
-        <h2>1. Acceptance of Terms</h2>
-        <p>By downloading, installing, or using Inxo, you agree to be bound by these Terms. If you do not agree to these Terms, please do not use the application.</p>
+        <div class="policy-topbar">
+            <a href="index.html" class="back-home">← Back to Home</a>
+            <div class="lang-switch">
+                <button type="button" id="btn-en" class="active" onclick="setLang('en')">English</button>
+                <button type="button" id="btn-cn" onclick="setLang('cn')">中文</button>
+            </div>
+        </div>
 
-        <h2>2. Description of Service</h2>
-        <p>Inxo is a minimalist focus and digital wellbeing tool. It provides application protection and time management features to help users reduce digital distractions.</p>
+        <!-- ===================== English ===================== -->
+        <div id="doc-en">
+            <h1>Terms of Service</h1>
+            <p>Last updated: December 24, 2026</p>
+            <p>Welcome to Inxo. These Terms of Service ("Terms") govern your use of the Inxo mobile application provided by Chongqing Wanyijia Technology Co., Ltd. ("Company", "we", or "us").</p>
 
-        <h2>3. Use of Application</h2>
-        <p>You may use Inxo for personal, non-commercial purposes only. You agree not to misuse the application or attempt to circumvent its protection features for illegal activities.</p>
+            <h2>1. Acceptance of Terms</h2>
+            <p>By downloading, installing, or using Inxo, you agree to be bound by these Terms. If you do not agree to these Terms, please do not use the application.</p>
 
-        <h2>4. Disclaimers & No Warranty</h2>
-        <p>The application is provided on an "AS IS" and "AS AVAILABLE" basis. Chongqing Wanyijia Technology Co., Ltd. makes no warranties, express or implied, regarding the effectiveness, reliability, or availability of the application's focus features.</p>
+            <h2>2. Description of Service</h2>
+            <p>Inxo is a minimalist focus and digital wellbeing tool. It provides application protection and time management features to help users reduce digital distractions.</p>
 
-        <h2>5. Limitation of Liability</h2>
-        <p>To the maximum extent permitted by law, Chongqing Wanyijia Technology Co., Ltd. shall not be liable for any direct, indirect, incidental, or consequential damages arising from your use of the application.</p>
+            <h2>3. Use of Application</h2>
+            <p>You may use Inxo for personal, non-commercial purposes only. You agree not to misuse the application or attempt to circumvent its protection features for illegal activities.</p>
 
-        <h2>6. Contact Us</h2>
-        <p>If you have any questions regarding these Terms, please contact us at ericoliver1303@outlook.com.</p>
+            <h2>4. Subscriptions &amp; Auto-Renewal</h2>
+            <p>Inxo may offer an optional auto-renewing subscription ("Inxo Pro").</p>
+            <p>&bull; <strong>Product:</strong> Inxo Pro, an auto-renewable subscription.</p>
+            <p>&bull; <strong>Length &amp; Price:</strong> 1 year at US$19.99 (or the equivalent price in your local currency as displayed in the App Store).</p>
+            <p>&bull; <strong>Free Trial:</strong> new subscribers may be offered a 7-day free trial. If you do not cancel before the trial ends, the subscription automatically converts to a paid subscription and your Apple Account will be charged.</p>
+            <p>&bull; <strong>Payment:</strong> payment is charged to your Apple Account upon confirmation of purchase.</p>
+            <p>&bull; <strong>Auto-Renewal:</strong> your subscription automatically renews for the same period unless you cancel at least 24 hours before the end of the current period. Your account is charged for renewal within 24 hours prior to the end of the current period.</p>
+            <p>&bull; <strong>Managing &amp; Canceling:</strong> you can manage or cancel your subscription at any time in your device's Settings &rarr; [your Apple Account] &rarr; Subscriptions, or in the App Store. Canceling stops future renewals; you keep access until the end of the current paid period. Any unused portion of a free trial is forfeited when you purchase a subscription.</p>
+            <p>&bull; <strong>Refunds:</strong> all purchases are processed by Apple. Refund requests are handled by Apple in accordance with the App Store terms.</p>
+
+            <h2>5. Disclaimers &amp; No Warranty</h2>
+            <p>The application is provided on an "AS IS" and "AS AVAILABLE" basis. Chongqing Wanyijia Technology Co., Ltd. makes no warranties, express or implied, regarding the effectiveness, reliability, or availability of the application's focus features.</p>
+
+            <h2>6. Limitation of Liability</h2>
+            <p>To the maximum extent permitted by law, Chongqing Wanyijia Technology Co., Ltd. shall not be liable for any direct, indirect, incidental, or consequential damages arising from your use of the application.</p>
+
+            <h2>7. Contact Us</h2>
+            <p>If you have any questions regarding these Terms, please contact us at ericoliver1303@outlook.com.</p>
+        </div>
+
+        <!-- ===================== 中文 ===================== -->
+        <div id="doc-cn" style="display:none">
+            <h1>服务条款</h1>
+            <p>最后更新：2026 年 12 月 24 日</p>
+            <p>欢迎使用本应用（Inxo）。本服务条款（「本条款」）规范你对由重庆万忆嘉科技有限公司（「本公司」「我们」）提供的本应用移动应用程序的使用。</p>
+
+            <h2>1. 条款的接受</h2>
+            <p>下载、安装或使用本应用，即表示你同意受本条款约束。若你不同意本条款，请勿使用本应用。</p>
+
+            <h2>2. 服务说明</h2>
+            <p>本应用是一款极简的专注与数字健康工具，提供应用保护与时间管理功能，帮助用户减少数字干扰。</p>
+
+            <h2>3. 应用的使用</h2>
+            <p>你仅可出于个人、非商业目的使用本应用。你同意不滥用本应用，也不为非法活动尝试绕过其保护功能。</p>
+
+            <h2>4. 订阅与自动续费</h2>
+            <p>本应用可能提供可选的自动续费订阅（「本应用 Pro」）。</p>
+            <p>&bull; <strong>产品：</strong>本应用 Pro，为自动续费订阅。</p>
+            <p>&bull; <strong>周期与价格：</strong>1 年，US$19.99（或 App Store 中显示的等值本地货币价格）。</p>
+            <p>&bull; <strong>免费试用：</strong>新订阅用户可能享有 7 天免费试用。若你未在试用结束前取消，订阅将自动转为付费订阅，并向你的 Apple 账户扣费。</p>
+            <p>&bull; <strong>付款：</strong>购买确认后，费用将从你的 Apple 账户扣除。</p>
+            <p>&bull; <strong>自动续费：</strong>除非你在当前周期结束前至少 24 小时取消，否则订阅将按相同周期自动续费。续费费用将在当前周期结束前 24 小时内从你的账户扣除。</p>
+            <p>&bull; <strong>管理与取消：</strong>你可随时在设备「设置」&rarr;「[你的 Apple 账户]」&rarr;「订阅」中，或在 App Store 中管理或取消订阅。取消后，未来续费将停止，你仍可使用至当前已付费周期结束。购买订阅后，免费试用的剩余部分即行失效。</p>
+            <p>&bull; <strong>退款：</strong>所有购买均由 Apple 处理。退款请求由 Apple 依据 App Store 条款处理。</p>
+
+            <h2>5. 免责声明与不提供保证</h2>
+            <p>本应用按「现状（AS IS）」及「现有（AS AVAILABLE）」基础提供。重庆万忆嘉科技有限公司对本应用专注功能的有效性、可靠性或可用性不作任何明示或默示的保证。</p>
+
+            <h2>6. 责任限制</h2>
+            <p>在法律允许的最大范围内，重庆万忆嘉科技有限公司对你因使用本应用而产生的任何直接、间接、附带或后果性损害不承担责任。</p>
+
+            <h2>7. 联系我们</h2>
+            <p>如你对本条款有任何疑问，请通过 ericoliver1303@outlook.com 与我们联系。</p>
+        </div>
 
         <div class="footer-note">
             &copy; 2026 Chongqing Wanyijia Technology Co., Ltd.
         </div>
     </div>
+
+    <script>
+        function setLang(lang) {
+            document.getElementById('doc-en').style.display = lang === 'en' ? 'block' : 'none';
+            document.getElementById('doc-cn').style.display = lang === 'cn' ? 'block' : 'none';
+            document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+            document.getElementById('btn-cn').classList.toggle('active', lang === 'cn');
+            document.documentElement.lang = lang === 'cn' ? 'zh-CN' : 'en';
+        }
+    </script>
 </body>
 </html>
